@@ -21,3 +21,4 @@
 | [android-advanced-bootcamp](android/courses/udemy/android-advanced-bootcamp) | 강의 | Udemy - (Jetpack, Architecture & More) Advanced Android Bootcamp | MVVM 클린 아키텍처 기반 영화, 뉴스 앱 |
 | [mirae-it-campus](android/training/mirae-it-campus) | 교육 | 미래IT캠퍼스 | 미니 프로젝트(식품 재고 관리, MP3 플레이어), 팀 프로젝트(Cinema Storage) |
 | [nepp-plus](android/training/nepp-plus) | 교육 | 넵플러스 | UI 기초, 컴포넌트, 라이브러리, 미니 프로젝트, 팀 프로젝트(GudocIn) |
+| [alley-glow](android/personal/alley-glow) | 개인 | 2026 서울 야간경제 활성화 해커톤 아이디어 (미참가) | 야간 청소 인력이 가게 광고 조끼를 입고 골목 가게를 안내하는 서비스(Android 앱, Supabase, 시민용 QR 웹 랜딩) |
