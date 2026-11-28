@@ -1,0 +1,31 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+/.idea/deploymentTargetSelector.xml
+/.idea/gradle.xml
+/.idea/material_theme_project_new.xml
+/.idea/appInsightsSettings.xml
+/.idea/dbnavigator.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+.kotlin
+CLAUDE.local.md
+
+# QR 랜딩 웹 접속 정보(배포는 GitHub Secrets)
+web/config.js
+
+# 공공데이터 원본(생활인구는 원본 재배포 금지. 공개 저장소에 올리지 않음)
+data/raw/
+
+# 파이썬 캐시
+__pycache__/

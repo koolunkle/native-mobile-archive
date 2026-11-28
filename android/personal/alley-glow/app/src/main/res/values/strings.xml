@@ -1,0 +1,186 @@
+<resources>
+    <!-- 공통 -->
+    <string name="app_name">Alley Glow</string>
+    <!-- 밤 시간대 칸(19–20시 …): 봉투 기록, 구역 지도 칩 공통 -->
+    <string name="slot_hours">%1$d–%2$d시</string>
+    <string name="role_worker">워커</string>
+    <string name="role_shop">상인</string>
+    <string name="account_menu">계정 메뉴</string>
+    <string name="sign_out">로그아웃</string>
+    <string name="retry">다시 시도</string>
+    <string name="optional">선택</string>
+    <string name="required">필수</string>
+    <string name="back">뒤로 가기</string>
+
+    <!-- 로그인 -->
+    <string name="login_subtitle">회원가입 없이 운영자가 발급한 계정으로 로그인해요</string>
+    <string name="login_email">이메일</string>
+    <string name="login_password">비밀번호</string>
+    <string name="login_submit">로그인</string>
+    <string name="login_error_empty">이메일과 비밀번호를 입력해 주세요.</string>
+    <string name="login_error_unregistered">등록되지 않은 계정이에요. 운영자에게 문의해 주세요.</string>
+    <string name="login_restore_error">계정 정보를 불러오지 못했어요. 네트워크를 확인한 뒤 다시 시도해 주세요.</string>
+    <string name="login_error_failed">로그인하지 못했어요. 이메일, 비밀번호, 네트워크를 확인해 주세요.</string>
+
+    <!-- 사진 칸·위치 기록 알림 -->
+    <string name="photo_add_desc">%1$s %2$d 촬영</string>
+    <string name="photo_remove_desc">%1$s 삭제</string>
+    <string name="tracking_channel">근무 중 위치 기록</string>
+    <string name="tracking_notification_text">근무를 마치면 기록을 멈춰요</string>
+    <!-- 구역 지도 -->
+    <string name="zonemap_title">오늘 밤, 어느 골목으로 갈까요?</string>
+    <string name="zonemap_load_error">구역 정보를 불러오지 못했어요. 네트워크를 확인한 뒤 다시 시도해 주세요.</string>
+    <string name="zonemap_select_hint">격자에서 근무할 구역을 고르세요</string>
+    <string name="zonemap_select_action">%1$s 선택</string>
+    <string name="zonemap_slot_all">평균</string>
+    <!-- 시간대 칩: 시작 시각만(19시 = 19–20시) -->
+    <string name="zonemap_slot">%1$d시</string>
+    <string name="zonemap_legend_title">추천도</string>
+    <string name="zonemap_legend_low">낮음</string>
+    <string name="zonemap_legend_high">높음</string>
+    <string name="zonemap_station">이태원역</string>
+    <string name="zonemap_rank">추천 %1$d위 · %2$d칸 중</string>
+    <string name="zonemap_score">추천 지수 %1$d/100</string>
+    <string name="zonemap_score_info_desc">추천 지수 설명</string>
+    <string name="zonemap_score_info">밤 인구 50%, 휴지통 거리 30%, 심야 매출 20%를 36칸 안에서 비교해 100점 만점으로 환산했어요. 시간대를 고르면 밤 인구를 그 한 시간 값으로 바꿔 계산해요. 가중치는 가정값입니다.</string>
+    <string name="zonemap_fact_pop">밤 인구</string>
+    <string name="zonemap_fact_pop_at">밤 인구 · %1$d시</string>
+    <string name="zonemap_fact_pop_value">%1$s명</string>
+    <string name="zonemap_fact_pop_vs_weekday">평일보다 %1$s</string>
+    <string name="zonemap_fact_bin">가까운 휴지통</string>
+    <string name="zonemap_fact_bin_caption">구역 중심에서</string>
+    <string name="zonemap_fact_sales">심야 매출</string>
+    <string name="zonemap_fact_sales_caption">21~24시 · 분기</string>
+    <string name="zonemap_start">이 구역에서 근무 시작</string>
+    <string name="zonemap_source_short">출처: 서울 열린데이터광장 · 서울특별시·KT</string>
+    <string name="zonemap_source_toggle">출처 자세히 보기</string>
+    <string name="zonemap_source">출처: 서울 열린데이터광장(서울 생활인구 2026.11, 가로쓰레기통 설치정보 2025.11, 상권분석서비스 2025), 서울특별시·KT</string>
+
+    <!-- 근무 중 -->
+    <string name="shift_status">근무 중</string>
+    <string name="shift_status_tracking">근무 중 · GPS 기록 중</string>
+    <string name="shift_emergency">긴급 연락</string>
+    <string name="shift_elapsed">근무 시간</string>
+    <string name="shift_started">%1$s 시작 · %2$s</string>
+    <string name="shift_consent_title">위치 기록 꺼짐</string>
+    <string name="shift_consent_body">근무 중에만 30초마다 기록해요\n구역 확인에만 써요</string>
+    <string name="shift_consent_denied">정확한 위치 권한을 허용해야 기록할 수 있어요.</string>
+    <string name="shift_consent_start">동의하고 시작</string>
+    <string name="shift_checkins">가게 체크인</string>
+    <string name="shift_checkins_value">%1$d곳</string>
+    <string name="shift_bags">채운 봉투</string>
+    <string name="shift_bags_value">%1$d장</string>
+    <string name="shift_bag_add_desc">채운 봉투 하나 추가</string>
+    <string name="shift_bag_undo_desc">마지막 봉투 되돌리기</string>
+    <string name="shift_slots_error">광고 일정을 불러오지 못했어요. 네트워크를 확인한 뒤 다시 시도해 주세요.</string>
+    <string name="shift_slots_none">오늘 남은 광고가 없어요</string>
+    <string name="shift_slot_now">지금 광고 %1$d–%2$d시</string>
+    <string name="shift_slot_next">다음 %1$d–%2$d시</string>
+    <string name="shift_before_photos">청소 전 사진</string>
+    <string name="shift_before_photos_caption">근무 종료 때 같은 자리, 같은 각도로 청소 후 사진을 찍어요</string>
+    <string name="shift_leave_title">근무를 그만둘까요?</string>
+    <string name="shift_leave_body">센 봉투 수와 청소 전 사진이 저장되지 않고 위치 기록도 멈춰요. 근무를 마치려면 근무 종료를 눌러 주세요.</string>
+    <string name="shift_leave_confirm">그만두기</string>
+    <string name="shift_leave_cancel">계속 근무</string>
+    <string name="shift_checkin_list">이번 근무에 체크인한 가게</string>
+    <string name="shift_checkin">QR 체크인</string>
+    <string name="shift_finish">근무 종료</string>
+    <string name="emergency_body">번호를 누르면 전화 앱이 열리고, 통화 버튼을 눌러야 연결됩니다.</string>
+    <string name="emergency_police">112 경찰</string>
+    <string name="emergency_fire">119 화재·구급</string>
+    <string name="close">닫기</string>
+
+    <!-- 가게 체크인 -->
+    <string name="checkin_title">가게 체크인</string>
+    <string name="checkin_idle_title">가게 앞 QR을 스캔하세요</string>
+    <string name="checkin_idle_caption">가게 50m 안에서만 체크인이 인정돼요</string>
+    <string name="checkin_working">위치 확인 중</string>
+    <string name="checkin_done_title">체크인 완료</string>
+    <string name="checkin_done_caption">가게에서 %1$s · %2$s</string>
+    <string name="checkin_done_count">이번 근무 %1$d번째 체크인</string>
+    <string name="checkin_too_far_title">%1$s 떨어져 있어요</string>
+    <string name="checkin_too_far_caption">가게 앞 50m 안에서 다시 스캔해 주세요</string>
+    <string name="checkin_unknown_title">등록되지 않은 QR</string>
+    <string name="checkin_unknown_caption">가게에 붙은 Alley Glow QR을 스캔해 주세요</string>
+    <string name="checkin_unknown_value">읽은 값: %1$s</string>
+    <string name="checkin_error_title">체크인하지 못했어요</string>
+    <string name="checkin_error_location">현재 위치를 확인하지 못했어요. 위치 서비스를 켜고 다시 시도해 주세요.</string>
+    <string name="checkin_error_network">네트워크를 확인한 뒤 다시 시도해 주세요.</string>
+    <string name="checkin_error_permission">정확한 위치 권한이 필요해요. 가게 앞인지 확인하는 데만 써요.</string>
+    <string name="checkin_error_scanner">QR 스캐너를 열지 못했어요. 잠시 뒤 다시 시도해 주세요.</string>
+    <string name="checkin_scan">QR 스캔</string>
+    <string name="checkin_rescan">다시 스캔</string>
+    <string name="checkin_scan_another">다른 가게 스캔</string>
+    <string name="checkin_back_to_shift">근무 화면으로</string>
+
+    <!-- 근무 종료 -->
+    <string name="collection_title">근무 종료</string>
+    <string name="collection_worked">오늘 근무</string>
+    <string name="collection_worked_value">%1$d시간 %2$d분</string>
+    <string name="collection_wage">예상 수당</string>
+    <string name="collection_wage_basis">시급 %1$s · 분 단위</string>
+    <string name="collection_track">근무 경로</string>
+    <string name="collection_track_caption">가운데 칸이 배정 구역 · 한 칸 250m · 점이 마지막 위치</string>
+    <string name="collection_track_outside"> · 범위 밖 기록 %1$d개</string>
+    <string name="collection_zone_share">구역 안 기록</string>
+    <string name="collection_zone_share_caption">GPS 기록 %1$d회 중 %2$d회</string>
+    <string name="collection_zone_share_value">%1$d%%</string>
+    <string name="collection_bags">채운 봉투 (100L)</string>
+    <string name="collection_bags_hint">근무 중에 기록한 봉투 수예요. 실제와 다르면 −/+로 맞춰 주세요</string>
+    <string name="collection_bags_total">합계</string>
+    <string name="collection_bag_minus_desc">%1$s 봉투 하나 빼기</string>
+    <string name="collection_bag_plus_desc">%1$s 봉투 하나 더하기</string>
+    <string name="collection_photos">채운 봉투 사진</string>
+    <string name="collection_photos_hint">채운 봉투가 모두 보이게 찍어 주세요</string>
+    <string name="collection_photos_hint_weighed">봉투와 저울 눈금이 함께 보이게 찍어 주세요</string>
+    <string name="collection_after_photos">청소 후 사진</string>
+    <string name="collection_after_photos_hint">청소 전 사진 %1$d장과 같은 자리, 같은 각도로 찍어요</string>
+    <string name="collection_after_photos_hint_none">청소 전 사진과 같은 자리에서 찍으면 비교하기 좋아요</string>
+    <string name="collection_weight">무게</string>
+    <string name="collection_weight_hint">저울로 쟀을 때만 적어 주세요. 비워 두어도 돼요</string>
+    <string name="collection_weight_general">일반 (kg)</string>
+    <string name="collection_weight_recycle">재활용 (kg)</string>
+    <string name="collection_note">특이사항</string>
+    <string name="collection_note_hint">민원, 위험 상황, 혼잡 등</string>
+    <string name="collection_submit">근무 종료하기</string>
+    <string name="collection_zero_bags_title">채운 봉투 0장</string>
+    <string name="collection_zero_bags_body">봉투를 채우지 않았다면 그대로 저장하고, 기록을 잊었다면 봉투 수를 고쳐 주세요.</string>
+    <string name="collection_zero_bags_confirm">그대로 저장</string>
+    <string name="collection_zero_bags_edit">봉투 수 고치기</string>
+    <string name="collection_error_weight">무게는 숫자로 적어 주세요.</string>
+    <string name="collection_error_photo">채운 봉투 사진을 1장 이상 찍어 주세요.</string>
+    <string name="collection_error_save">저장하지 못했어요. 네트워크를 확인한 뒤 다시 시도해 주세요. 입력과 사진은 그대로 남아 있어요.</string>
+
+    <!-- 상인 리포트 -->
+    <string name="report_no_shop">이 계정에 연결된 가게가 없어요. 운영자에게 문의해 주세요.</string>
+    <string name="report_load_error">리포트를 불러오지 못했어요. 네트워크를 확인한 뒤 다시 시도해 주세요.</string>
+    <string name="report_owner">%1$s 사장님</string>
+    <string name="report_title">%1$d월 우리 골목 리포트</string>
+    <string name="report_nights">청소한 밤</string>
+    <string name="report_nights_value">%1$d회</string>
+    <string name="report_nights_caption">가게 앞 체크인 기준</string>
+    <string name="report_bags">치운 쓰레기</string>
+    <string name="report_bags_value">%1$d봉투</string>
+    <string name="report_bags_caption">100L 봉투 기준</string>
+    <string name="report_scans">홍보물 QR 스캔</string>
+    <string name="report_scans_caption">시민이 안내를 연 횟수</string>
+    <string name="report_clean">거리 청결도</string>
+    <string name="report_clean_value">%1$s점</string>
+    <string name="report_clean_caption">시민 평가 평균 · 5점 만점</string>
+    <string name="report_ad">광고 노출 시간</string>
+    <string name="report_ad_value">%1$d시간 %2$d분</string>
+    <string name="report_ad_caption">근무 중 우리 가게 광고를 단 시간 · 근무자 합계</string>
+    <string name="report_guests">광고 보고 온 손님</string>
+    <string name="report_guests_value">%1$d명</string>
+    <string name="report_guests_caption">“클린 워커 보고 왔어요”라고 하면 눌러 주세요</string>
+    <string name="report_guests_add">+1</string>
+    <string name="report_guests_failed">손님을 기록하지 못했어요. 다시 눌러 주세요.</string>
+    <string name="report_recent">최근 청소 기록</string>
+    <string name="report_recent_empty">아직 청소 기록이 없어요</string>
+    <string name="report_night_detail">%1$s · 가게 앞 체크인 %2$d회</string>
+    <string name="report_photo_before">전</string>
+    <string name="report_photo_after">후</string>
+    <string name="report_photo_desc">청소 %1$s 사진</string>
+    <string name="report_photo_open">청소 전후 사진 크게 보기</string>
+    <string name="report_photo_none">사진 없음</string>
+</resources>
